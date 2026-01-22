@@ -1,13 +1,3 @@
-# 📝 Reflect – Journal App (MVP)
-
-> ⚠️ This file is intended for use with the AI IDE **Windsurf**.  
-> Do **not** modify this file unless you are **95% confident** in the changes.  
-> If unsure, **ask clarifying questions** before making edits.
-
-A simplified, mood‑tagging journal app. This README aligns with your **React + Vite** front end that is already set up.
-
----
-
 ## 🚀 Getting Started (Front End)
 
 This codebase was bootstrapped from the Magic Patterns Vite template.
